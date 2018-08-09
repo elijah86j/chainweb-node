@@ -4,7 +4,7 @@
 {-# LANGUAGE UnicodeSyntax #-}
 
 -- |
--- Module: IntChainDb
+-- Module: Main
 -- Copyright: Copyright © 2018 Kadena LLC.
 -- License: MIT
 -- Maintainer: Lars Kuhtz <lars@kadena.io>
@@ -17,7 +17,7 @@
 -- an observer that observes the stream of entries that are added to the
 -- database.
 --
-module IntChainDb
+module Main
 ( main
 , example
 ) where
